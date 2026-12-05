@@ -153,6 +153,28 @@ pre.crash{white-space:pre-wrap;word-break:break-word;background:#07080d;border:1
   .toolbar input,.toolbar select{max-width:none;flex:1 1 140px}
 }
 @media (max-width:460px){ .stats{grid-template-columns:1fr} }
+
+/* ---------- Taşma / kayma / üst üste binmeye karşı sağlamlaştırma ---------- */
+html,body{overflow-x:hidden}
+main{min-width:0}
+.content{max-width:100%}
+.row{min-width:0}
+.grow{min-width:0}
+img,video,canvas{max-width:100%;height:auto}
+.kv>div{min-width:0;overflow-wrap:anywhere}
+.stat .v{overflow-wrap:anywhere}
+.m1 .t{min-width:0}
+.top h1{min-width:0}
+.pill{white-space:nowrap}
+td{overflow-wrap:anywhere}
+.who{word-break:break-word}
+@media (max-width:460px){
+  .kv{grid-template-columns:1fr;gap:2px 0}
+  .kv div:nth-child(even){margin-bottom:8px}
+  .dialog .actions .btn{flex:1 1 auto;justify-content:center}
+  .content{padding:14px 10px 48px}
+  .top{padding:10px 12px}
+}
 </style>
 </head>
 <body>
